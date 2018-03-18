@@ -10,7 +10,7 @@ configurações do lenovo t470
   * i3blocks
   * diversos scripts
         * lock
-        * shutdown, reboot, hibernate, 
+        * shutdown, reboot, hibernate, suspend
 
 ## apps e cli
   * screen
