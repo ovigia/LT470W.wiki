@@ -11,4 +11,4 @@ o LT470 visto por dentro:
 ![T470](https://github.com/ovigia/LT470W/blob/master/wiki_images/lenovo-laptop-thinkpad-t470-gallery-01.jpg)
 
 teste
-![imagem](./images/lenovo-laptop-thinkpad-t470-gallery-01.jpg
+![imagem](/images/lenovo-laptop-thinkpad-t470-gallery-01.jpg
