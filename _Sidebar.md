@@ -1,4 +1,4 @@
-# [TOC](https://github.com/ovigia/LT470W/wiki/00Home)
+# [TOC](https://github.com/ovigia/LT470W/wiki/Home)
 
 ### [Hardware](https://github.com/ovigia/LT470W/wiki/hardware)
 
