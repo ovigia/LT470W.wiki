@@ -8,7 +8,4 @@ o LT470 visto por dentro:
 * [Lenovo Specification](http://psref.lenovo.com/Product/ThinkPad_T470)
 * [Lenovo BIOS](https://support.lenovo.com/pt/en/solutions/len-18282 "Meltdown+Spectre")
 
-![T470](https://github.com/ovigia/LT470W/blob/master/wiki_images/lenovo-laptop-thinkpad-t470-gallery-01.jpg)
-
-teste
-![imagem](/images/lenovo-laptop-thinkpad-t470-gallery-01.jpg
+[[/images/lenovo-laptop-thinkpad-t470-gallery-01.jpg|imagem]]
