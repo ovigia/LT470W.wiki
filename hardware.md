@@ -4,5 +4,6 @@ o LT470 visto por dentro:
 * [Thinkwiki](https://www.thinkwiki.org/wiki/Hardware_Specifications)
 * [ThinkPad series](https://www.thinkwiki.org/wiki/ThinkPad_series)
 * [Lenovo ThinkPad T470](https://wiki.archlinux.org/index.php/Lenovo_ThinkPad_T470 "ArchWiki")
+* [Reddit info](https://www.reddit.com/r/thinkpad/comments/60jayx/information_overload_differences_between_t470/ "reddit")
 
 ![T470](/images/lenovot470.jpg)
