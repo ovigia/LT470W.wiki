@@ -13,6 +13,7 @@ configurações do lenovo t470
         * shutdown, reboot, hibernate, suspend
 
 ## apps e cli
+  * bashrc
   * screen
   * tmux
   * vim
