@@ -3,7 +3,7 @@
 
 ### Configurações
 
-	* redshift
+	- redshift
 		
 		.config/redshift.conf
 
