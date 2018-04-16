@@ -11,5 +11,7 @@ página dedicada à configuração do [xfce4](https://xfce.org/ "Desktop Environ
 	- xlockmore
 	- redshift
 	- redshift-gtk
+    - xfce4-weather-plugin
+    - xscreensaver
 
 ### Configurações
